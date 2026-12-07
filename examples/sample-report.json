@@ -1,0 +1,28 @@
+{
+  "mode": "production",
+  "target": "https://example.com/",
+  "files_checked": 7,
+  "ok": false,
+  "error_count": 2,
+  "warning_count": 1,
+  "findings": [
+    {
+      "severity": "ERROR",
+      "rule": "PROD_NOINDEX_LEAK",
+      "file": "services/index.html",
+      "message": "Production indexable page contains noindex directive."
+    },
+    {
+      "severity": "ERROR",
+      "rule": "SKIPPED_HEADING_LEVEL",
+      "file": "about/index.html",
+      "message": "Skipped heading level H1 -> H3."
+    },
+    {
+      "severity": "WARNING",
+      "rule": "TITLE_LENGTH",
+      "file": "contact/index.html",
+      "message": "Title is 64 chars (target < 58)."
+    }
+  ]
+}

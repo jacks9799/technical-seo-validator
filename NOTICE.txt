@@ -1,0 +1,6 @@
+Copyright (c) 2026 Joel A. Jackson. All Rights Reserved.
+
+This repository is published strictly as an architecture overview and
+output demonstration. The underlying Python source code, validation engine,
+and rule implementations remain private proprietary intellectual property.
+No license is granted to copy, redistribute, or reuse proprietary code.
