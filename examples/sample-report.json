@@ -1,7 +1,5 @@
 {
-  "mode": "production",
   "target": "https://example.com/",
-  "files_checked": 7,
   "ok": false,
   "error_count": 2,
   "warning_count": 1,
@@ -16,13 +14,13 @@
       "severity": "ERROR",
       "rule": "SKIPPED_HEADING_LEVEL",
       "file": "about/index.html",
-      "message": "Skipped heading level H1 -> H3."
+      "message": "Skipped heading level in document outline."
     },
     {
       "severity": "WARNING",
-      "rule": "TITLE_LENGTH",
+      "rule": "METADATA_QUALITY",
       "file": "contact/index.html",
-      "message": "Title is 64 chars (target < 58)."
+      "message": "Meta title exceeds recommended display budget."
     }
   ]
 }
